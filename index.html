@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Snake</h1>
+      <div id="scoreboard">
+        <div class="score-box">
+          <span class="score-label">Score</span>
+          <span id="score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="score-label">Best</span>
+          <span id="best">0</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="canvas-wrapper">
+        <canvas id="game-canvas"></canvas>
+        <div id="overlay" class="visible">
+          <div id="overlay-content">
+            <div id="overlay-icon">🐍</div>
+            <h2 id="overlay-title">Snake</h2>
+            <p id="overlay-msg">Swipe or use the D-pad to move</p>
+            <button id="start-btn">Play</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div id="dpad">
+        <button class="dpad-btn" id="btn-up"   data-dir="UP">▲</button>
+        <div class="dpad-row">
+          <button class="dpad-btn" id="btn-left"  data-dir="LEFT">◀</button>
+          <div class="dpad-center"></div>
+          <button class="dpad-btn" id="btn-right" data-dir="RIGHT">▶</button>
+        </div>
+        <button class="dpad-btn" id="btn-down"  data-dir="DOWN">▼</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
